@@ -1,0 +1,18 @@
+:root{--bg:#f4f1e6;--ink:#2f3a2f;--muted:#6b7a6b;--accent:#2f5d47;--card:#fffdf6}
+@media (prefers-color-scheme:dark){:root{--bg:#1d2420;--ink:#e8eadf;--muted:#a3ad9f;--accent:#8cc5a6;--card:#262e29}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","PingFang SC","Helvetica Neue",sans-serif}
+a{color:var(--accent)}
+main{max-width:760px;margin:0 auto;padding:40px 22px 80px}
+.hero{text-align:center;padding:24px 0 8px}
+.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+.hero h1{font-size:40px;margin:16px 0 4px;letter-spacing:.02em}
+.hero .sub{font-size:20px;color:var(--muted);margin:0 0 18px}
+.promo{background:var(--card);border-radius:18px;padding:18px 22px;margin:20px 0}
+.cta{display:inline-block;background:#000;color:#fff;border-radius:12px;padding:12px 22px;text-decoration:none;font-weight:600}
+.desc{white-space:pre-line}
+.lang{margin:8px 0 0;font-size:14px}
+.lang select{font:inherit;padding:4px 8px;border-radius:8px}
+footer{margin-top:40px;font-size:14px;color:var(--muted);text-align:center}
+.doc h1{margin-top:28px}.doc section{border-bottom:1px solid rgba(127,127,127,.2);padding-bottom:28px}
+.muted{color:var(--muted)}.back{text-decoration:none}.langs{font-size:14px;margin-top:8px}
