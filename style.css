@@ -19,3 +19,7 @@ footer{margin-top:40px;font-size:14px;color:var(--muted);text-align:center}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:15px;padding-bottom:10px;border-bottom:1px solid rgba(127,127,127,.2)}
 .top nav a{text-decoration:none}.top nav a[aria-current]{font-weight:600;color:var(--ink)}
 .top .lang select{font:inherit;padding:3px 6px;border-radius:8px;margin-left:4px}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin:8px -22px 18px;padding-left:22px}
+.gallery img{flex:0 0 auto;width:220px;height:auto;border-radius:18px;scroll-snap-align:start;box-shadow:0 4px 16px rgba(0,0,0,.10)}
+.facts{width:100%;border-collapse:collapse;margin:12px 0 24px}.facts td{padding:6px 8px;border-bottom:1px solid rgba(127,127,127,.2);vertical-align:top}.facts td:first-child{color:var(--muted);width:34%}
+.dl{display:inline-block;margin:4px 8px 4px 0;padding:8px 14px;border-radius:10px;background:var(--card);text-decoration:none;font-weight:600}
